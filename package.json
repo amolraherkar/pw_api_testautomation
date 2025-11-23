@@ -1,0 +1,22 @@
+{
+  "name": "pw_api_testautomation",
+  "version": "1.0.0",
+  "description": "Playwright API Test Automation Framework with OAuth 2.0",
+  "type": "module",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:api": "npx playwright test tests/",
+    "report": "npx playwright show-report",
+    "install-playwright": "npx playwright install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^24.7.2"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "playwright": "^1.56.0"
+  }
+}

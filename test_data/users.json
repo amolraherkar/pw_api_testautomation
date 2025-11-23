@@ -1,0 +1,76 @@
+{
+  "validUsers": [
+    {
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "username": "johndoe",
+      "phone": "1-770-736-8031",
+      "website": "hildegard.org",
+      "address": {
+        "street": "Main Street",
+        "suite": "Apt. 123",
+        "city": "New York",
+        "zipcode": "10001",
+        "geo": {
+          "lat": "40.7128",
+          "lng": "-74.0060"
+        }
+      },
+      "company": {
+        "name": "ABC Company",
+        "catchPhrase": "Multi-layered client-server neural-net",
+        "bs": "harness real-time e-markets"
+      }
+    },
+    {
+      "name": "Jane Smith",
+      "email": "jane.smith@example.com",
+      "username": "janesmith",
+      "phone": "1-555-123-4567",
+      "website": "example.com",
+      "address": {
+        "street": "Oak Avenue",
+        "suite": "Suite 500",
+        "city": "Los Angeles",
+        "zipcode": "90210",
+        "geo": {
+          "lat": "34.0522",
+          "lng": "-118.2437"
+        }
+      },
+      "company": {
+        "name": "XYZ Corp",
+        "catchPhrase": "Proactive didactic contingency",
+        "bs": "synergize scalable supply-chains"
+      }
+    }
+  ],
+  "invalidUsers": [
+    {
+      "name": "",
+      "email": "invalid-email",
+      "username": ""
+    },
+    {
+      "name": "Test User",
+      "email": "not-an-email",
+      "username": "testuser"
+    },
+    {
+      "email": "missingname@example.com",
+      "username": "missingname"
+    }
+  ],
+  "updateUsers": [
+    {
+      "name": "Updated John Doe",
+      "email": "updated.john@example.com",
+      "username": "updatedjohndoe"
+    },
+    {
+      "name": "Modified Jane Smith",
+      "email": "modified.jane@example.com", 
+      "username": "modifiedjane"
+    }
+  ]
+}

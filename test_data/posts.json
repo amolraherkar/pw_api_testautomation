@@ -1,0 +1,67 @@
+{
+  "validPosts": [
+    {
+      "userId": 1,
+      "title": "Test Post Title 1",
+      "body": "This is a test post body content for testing purposes. It contains more detailed information about the post and serves as sample data for API testing."
+    },
+    {
+      "userId": 2,
+      "title": "Another Test Post",
+      "body": "This is another test post body content. It demonstrates different data that can be used for testing CRUD operations in the API framework."
+    },
+    {
+      "userId": 3,
+      "title": "Sample Post for Testing",
+      "body": "This sample post is used to verify that the POST endpoint works correctly with various data inputs and validates the response structure."
+    }
+  ],
+  "invalidPosts": [
+    {
+      "userId": 1,
+      "title": "",
+      "body": "Post with empty title should fail validation"
+    },
+    {
+      "userId": null,
+      "title": "Post without user ID",
+      "body": "This post should fail because userId is required"
+    },
+    {
+      "userId": 1,
+      "title": "Post with very short body",
+      "body": "short"
+    },
+    {
+      "title": "Missing user ID",
+      "body": "This post is missing the userId field entirely"
+    }
+  ],
+  "updatePosts": [
+    {
+      "title": "Updated Post Title",
+      "body": "This is the updated body content for the post after making a PUT request to modify the existing resource."
+    },
+    {
+      "title": "Completely New Title",
+      "body": "This body has been completely replaced with new content during the update operation."
+    }
+  ],
+  "edgeCases": [
+    {
+      "userId": 1,
+      "title": "Post with very long title that might test boundary conditions in the API",
+      "body": "This is a test post body content for testing purposes."
+    },
+    {
+      "userId": 99999,
+      "title": "Post with non-existent user ID",
+      "body": "This post tests how the API handles references to users that don't exist."
+    },
+    {
+      "userId": 1,
+      "title": "Special Characters: !@#$%^&*()",
+      "body": "Post body with special characters: <html> & </html> tags and other symbols."
+    }
+  ]
+}
